@@ -11,13 +11,13 @@
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
     <GenerateDependencyFile>false</GenerateDependencyFile>
-    <OutputPath Condition=" '$(Configuration)' == 'Release' ">..\Intrigue\Assemblies\</OutputPath>
+    <OutputPath Condition=" '$(Configuration)' == 'Release' ">Intrigue\Assemblies\</OutputPath>
     <DebugType>none</DebugType>
   </PropertyGroup>
 
   <ItemGroup>
     <Reference Include="Assembly-CSharp">
-      <HintPath>Libs\Assembly-CSharp.dll</HintPath>
+      <HintPath>Solution\Libs\Assembly-CSharp.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <!--  UnityEngine API в RimWorld 1.7 предоставляется через UnityStubs.dll.
